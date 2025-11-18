@@ -1,0 +1,157 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #FFF8DE, #FFF2C6);
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding-top: 80px;
+  margin: 0;
+  color: #333;
+}
+
+.container {
+  background: #fff;
+  padding: 30px 40px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  width: 750px;
+  max-width: 90%;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2575fc;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px 18px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+input:focus {
+  border-color: #2575fc;
+  outline: none;
+  box-shadow: 0 0 10px rgba(37,117,252,0.3);
+}
+
+button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 50px;
+  background-color: #2575fc;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1a5ac0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+li {
+  background: #f1f1f1;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 20px;
+  transition: 0.3s;
+  gap: 10px;
+}
+
+li span {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+li:hover {
+  background: #e0e0e0;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: #ff4b5c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.delete-btn:hover {
+  background: #d63a4a;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding-top: 40px;
+  }
+
+  .container {
+    padding: 20px;
+    width: 100%;
+    max-width: 92%;
+  }
+
+  .container h1 {
+    font-size: 22px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  input {
+    width: 95%;
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  li {
+    font-size: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delete-btn {
+    align-self: flex-end;
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+}
